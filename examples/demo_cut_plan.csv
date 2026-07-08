@@ -1,0 +1,7 @@
+group,source_video,start,end,id,scenario,objects,note,priority
+01_baseline,video_01.avi,00:01:20,00:01:45,G01,baseline,pipe;bush,clear pipe and bush,high
+01_baseline,video_01.avi,00:04:10,00:04:35,G02,baseline,vehicle,clear vehicle,medium
+02_hard_cases,video_03.avi,00:10:05,00:10:30,H01,pipe_occlusion,pipe,pipe partially covered by grass,high
+02_hard_cases,video_03.avi,00:15:10,00:15:40,H02,bush_overlap,bush,overlapping bushes,medium
+03_unknown_objects,video_07.avi,00:02:15,00:02:45,U01,unknown,rock;debris,possible new classes,high
+04_negative_scenes,video_08.avi,00:00:30,00:01:00,N01,empty,none,no target objects,high
